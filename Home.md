@@ -30,13 +30,14 @@
 - [ ] ~~Les commits respectent la convention de nommage interne (ex : Conventional Commits)~~
 - [ ] La Pull Request ne contient pas de fichiers inutiles (data temporaire, caches, .Rhistory…)
 - [ ] ~~Le changelog est mis à jour~~
+- [ ] La branche est à jour avec main / dev avant merge
 
 
 # DoD – Développeurs HTML / CSS / JavaScript (Frontend)
 ## Fonctionnel
 
 - [ ] Les fonctionnalités implémentées répondent à la user story et aux critères d’acceptation
-- [ ] L’UI/UX respecte les maquettes (Figma, XD…)
+- [ ] L’UI/UX respecte les maquettes (Figma)
 - [ ] Le site/app est responsive (mobile / tablette / desktop)
 - [ ] Le rendu est cohérent entre les navigateurs majeurs (Chrome, Firefox, Edge, Safari)
 
@@ -45,21 +46,20 @@
 - [ ] Le code HTML est valide (W3C validator)
 - [ ] Le CSS suit une méthodologie (BEM, ITCSS, Tailwind conventions…)
 - [ ] Le JS est découpé en modules/fonctions cohérentes
-- [ ] Aucune duplication de code (DRY)
+- [ ] Aucun code nouvellement créé est dupliqué (DRY)
 - [ ] Aucun console.log, code mort ou variable globale non maîtrisée
 - [ ] Les bonnes pratiques de performance DOM / JS sont respectées
 
 ## Tests
 
-- [ ] Tests unitaires créés ou mis à jour (Jest, Vitest…)
-- [ ] Tests E2E mis à jour si nécessaire (Cypress, Playwright)
-- [ ] Tous les tests passent (Status : PASSED)
+- [ ] ~~Tests unitaires créés ou mis à jour (Jest, Vitest…)~~
+- [ ] ~~Tests E2E mis à jour si nécessaire (Cypress, Playwright)~~
+- [ ] ~~Tous les tests passent~~
 
 ## Sécurité
 
 - [ ] Aucun contenu dangereux injecté (XSS, innerHTML non contrôlé)
 - [ ] Les entrées utilisateurs sont validées côté client
-- [ ] Les dépendances npm vulnérables sont mises à jour
 
 ## Performances
 
@@ -76,6 +76,6 @@
 
 ## Git & collaboration
 
-- [ ] Les commits respectent la convention interne (ex : Conventional Commits)
-- [ ] Les fichiers générés (dist/, .cache, node_modules/) ne sont pas ajoutés à la PR
+- [ ] ~~Les commits respectent la convention de nommage interne (ex : Conventional Commits)~~
+- [ ] ~~Les fichiers générés (dist/, .cache, node_modules/) ne sont pas ajoutés à la PR~~
 - [ ] La branche est à jour avec main / dev avant merge

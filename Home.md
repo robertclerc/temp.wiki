@@ -2,7 +2,7 @@
 ## Qualité du code
 
 - [ ] Les docstrings / commentaires sont créés ou mis à jour pour toutes les fonctions impactées
-- ~~[ ] Le code est formaté avec formatR et/ou styler~~
+- [ ] ~~Le code est formaté avec formatR et/ou styler~~
 - [ ] Le code est découpé en fonctions simples, testables et cohérentes (1 fonction = 1 responsabilité)
 - [ ] Aucune fonction ne dépasse 150 lignes (ou la limite interne définie)
 - [ ] Aucun code dupliqué (DRY)

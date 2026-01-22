@@ -17,7 +17,7 @@
 - [ ] ~~Les tests fonctionnels (TF) sont créés pour les nouvelles fonctionnalités~~
 - [ ] ~~Les tests fonctionnels modifiés sont mis à jour~~
 - [ ] ~~Tous les tests fonctionnels passent (Status : PASSED)~~
-- [ ] ~~Le coverage des tests atteint le seuil attendu (seuil à définir, 80 % par défault) ~~
+- [ ] ~~Le coverage des tests atteint le seuil attendu (seuil à définir, 80 % par défault)~~
 
 ## Intégration & documentation
 

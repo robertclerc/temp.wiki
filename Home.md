@@ -1,4 +1,4 @@
-DoD – Développeurs R (Backend / Data / Scripts)
+# DoD – Développeurs R (Backend / Data / Scripts)
 Qualité du code
 
 - [ ] Les docstrings / commentaires roxygen2 sont créés ou mis à jour pour toutes les fonctions impactées

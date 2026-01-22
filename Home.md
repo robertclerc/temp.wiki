@@ -21,16 +21,15 @@
 
 ## Intégration & documentation
 
-- [ ] Le README, wiki ou manuel utilisateur est mis à jour
-- [ ] Les scripts R ou packages s’exécutent sans warnings inattendus
-- [ ] Les dépendances R nécessaires sont déclarées et documentées
+- [ ] ~~Le README, wiki ou manuel utilisateur est mis à jour~~
+- [ ] ~~Les scripts R ou packages s’exécutent sans warnings inattendus~~
 - [ ] Les outputs (dataframes, fichiers, logs…) sont conformes aux attentes
 
 ## Git & collaboration
 
-- [ ] Les commits respectent la convention de nommage interne (ex : Conventional Commits)
-- [ ] La MR/PR ne contient pas de fichiers inutiles (data temporaire, caches, .Rhistory…)
-- [ ] Le changelog est mis à jour si le projet en utilise un
+- [ ] ~~Les commits respectent la convention de nommage interne (ex : Conventional Commits)~~
+- [ ] La Pull Request ne contient pas de fichiers inutiles (data temporaire, caches, .Rhistory…)
+- [ ] ~~Le changelog est mis à jour~~
 
 
 # DoD – Développeurs HTML / CSS / JavaScript (Frontend)

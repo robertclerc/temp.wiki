@@ -3,21 +3,21 @@
 
 - [ ] Les docstrings / commentaires sont créés ou mis à jour pour toutes les fonctions impactées
 - [ ] ~~Le code est formaté avec formatR et/ou styler~~
-- [ ] Le code est découpé en fonctions simples, testables et cohérentes (1 fonction = 1 responsabilité)
-- [ ] Aucune fonction ne dépasse 150 lignes (ou la limite interne définie)
-- [ ] Aucun code dupliqué (DRY)
+- [ ] Le code est découpé en fonctions simples, testables (TUs) et cohérentes (1 fonction = 1 tâche)
+- [ ] Aucune fonction ne dépasse 150 lignes (limite à définir)
+- [ ] Aucun code nouvellement créé est dupliqué (DRY)
 - [ ] N’utilise pas de grepl dans un filter() pour filtrer une dataframe (préférer str_detect() ou équivalent)
-- [ ] Les conventions de nommage du projet sont respectées
+- [ ] ~~Les conventions de nommage du projet sont respectées~~
 
 ## Tests & stabilité
 
-- [ ] Les tests unitaires (testthat) sont créés pour les nouvelles fonctions
-- [ ] Les tests unitaires existants sont mis à jour si nécessaire
-- [ ] Tous les tests unitaires passent (Status : PASSED)
-- [ ] Les tests fonctionnels (TF) sont créés pour les nouvelles fonctionnalités
-- [ ] Les tests fonctionnels modifiés sont mis à jour
-- [ ] Tous les tests fonctionnels passent (Status : PASSED)
-- [ ] Le coverage des tests atteint le seuil attendu
+- [ ] ~~Les tests unitaires (testthat) sont créés pour les nouvelles fonctions~~
+- [ ] ~~Les tests unitaires existants sont mis à jour si nécessaire~~
+- [ ] ~~Tous les tests unitaires passent (Status : PASSED)~~
+- [ ] ~~Les tests fonctionnels (TF) sont créés pour les nouvelles fonctionnalités~~
+- [ ] ~~Les tests fonctionnels modifiés sont mis à jour~~
+- [ ] ~~Tous les tests fonctionnels passent (Status : PASSED)~~
+- [ ] ~~Le coverage des tests atteint le seuil attendu (seuil à définir, 80 % par défault) ~~
 
 ## Intégration & documentation
 
